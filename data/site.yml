@@ -7,13 +7,15 @@
 #  - mantenha a indentação com ESPAÇOS (nunca tab);
 #  - use aspas quando o texto tiver ":" ou "#", ou começar com [ { * -
 #  - fórmulas: $...$ no texto e $$...$$ num parágrafo próprio (LaTeX);
-#  - textos aceitam **negrito**, *itálico*, [link](https://...) e listas com "- ".
+#  - textos aceitam **negrito**, *itálico*, [link](https://...) e listas com "- ";
+#  - com languages: [pt, en], qualquer texto pode ser {pt: ..., en: ...}; veja o README.
 # ------------------------------------------------------------------
 
 name: Ana Exemplo
 title: Ana Exemplo                 # título da aba do navegador
 description: Ana Exemplo, Departamento de Matemática, Universidade Exemplo.
 lang: pt-BR
+languages: [pt]                   # [pt, en] mostra o botão PT/EN; veja "Duas línguas" no README
 email: ana.exemplo@exemplo.edu.br
 favicon: assets/favicon.svg
 
@@ -70,18 +72,10 @@ data:
   students: data/students.yml
   links: data/links.yml
 
-# Palavras usadas pelo site (para um site em inglês, troque por Upcoming, Slides, Current, Former...).
-labels:
-  upcoming: Em breve
-  slides: Slides
-  video: Vídeo
-  current: Atuais
-  former: Anteriores
-  contact: Contato
-  bibtex: BibTeX
-  copied: Copiado para a área de transferência
-  copyfail: Selecione o texto para copiar
-  theme: Alternar tema claro ou escuro
+# As palavras do próprio site (Em breve, Slides, Contato...) já vêm em português e inglês.
+# Para trocar alguma, acrescente por exemplo:
+# labels:
+#   upcoming: {pt: Próximas, en: Coming up}
 
 # ------------------------------------------------------------------
 #  Páginas: cada uma tem um id (endereço: #id), um title (menu) e uma lista de blocos.
@@ -107,7 +101,7 @@ pages:
           - {label: ana.exemplo@exemplo.edu.br, url: "mailto:ana.exemplo@exemplo.edu.br", style: primary}
           - {label: Publicações, url: "#publicacoes"}
           - {label: Lattes, url: "http://lattes.cnpq.br/"}
-        aside: {type: bruhat, n: 4, start: "3412", caption: "Ordem de Bruhat em $S_4$ · toque em um elemento"}     # apague esta linha se não quiser o diagrama
+        aside: {type: bruhat, n: 4, start: "3412"}     # apague esta linha se não quiser o diagrama
 
       - type: image                     # foto larga: coloque o arquivo em assets/ e apague "hide: true"
         hide: true
