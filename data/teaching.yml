@@ -1,0 +1,6 @@
+# EXEMPLOS: troque pelas suas disciplinas. Um item por semestre, com o semestre entre aspas ("2026.1").
+# O site agrupa por ano, do mais recente para o mais antigo, e destaca o ano mais recente.
+
+- {semester: "2026.1", courses: [Cálculo I, Álgebra Linear]}
+- {semester: "2025.2", courses: [Cálculo II]}
+- {semester: "2025.1", courses: [Cálculo I, "Tópicos: combinatória"]}

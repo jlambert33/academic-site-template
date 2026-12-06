@@ -1,0 +1,14 @@
+# EXEMPLOS: troque pelas suas palestras. Pode escrever em qualquer ordem: o site ordena da mais recente.
+# date: AAAA ou AAAA-MM-DD (entre aspas). Datas futuras ganham a etiqueta "Em breve".
+# slides e video são links opcionais.
+
+- date: "2027-03-15"
+  title: Uma palestra futura de exemplo
+  event: Seminário de Exemplo
+  place: Cidade
+
+- date: "2025-08-20"
+  title: Uma palestra de exemplo
+  event: Encontro Brasileiro de Exemplos
+  place: Outra Cidade
+  slides: https://www.example.org/slides.pdf

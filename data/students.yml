@@ -1,0 +1,8 @@
+# EXEMPLOS: troque pelos seus orientandos. info é texto livre (nível, ano, bolsa, título...).
+# Se não quiser esta seção, deixe as duas listas vazias: current: [] e former: []
+
+current:
+  - {name: Estudante Exemplo, info: "Iniciação científica"}
+
+former:
+  - {name: Outro Estudante, info: "TCC, 2025. *Título do trabalho*"}

@@ -1,0 +1,51 @@
+# EXEMPLOS: troque pelos seus trabalhos.
+# Um item por trabalho. type: article | preprint | thesis | progress
+# links: quantos quiser, cada um com rótulo e endereço (arXiv, DOI, PDF, Código...).
+# status: nota curta em destaque, como "Aceito para publicação".
+# bibtex: opcional. Cole a entrada do MathSciNet, zbMATH, arXiv ou da revista depois de "bibtex: |",
+#         com recuo. Sem ele, o botão BibTeX monta uma entrada a partir dos outros campos.
+# bibauthors: opcional, lista completa de autores para a entrada automática.
+
+- type: article
+  year: 2025
+  title: Um artigo de exemplo sobre permutações
+  authors: com B. Coautor
+  bibauthors: [Ana Exemplo, Beatriz Coautor]
+  venue: Revista Exemplo 12(3) (2025), 1–20
+  links:
+    arXiv: https://arxiv.org/
+    DOI: https://doi.org/
+
+- type: article
+  year: 2022
+  title: Outro artigo de exemplo
+  venue: Journal of Examples 5 (2022), 100–120
+  links:
+    arXiv: https://arxiv.org/
+  bibtex: |
+    @article{Exemplo2022,
+      author = {Ana Exemplo},
+      title = {Outro artigo de exemplo},
+      journal = {Journal of Examples},
+      volume = {5},
+      year = {2022},
+      pages = {100--120}
+    }
+
+- type: preprint
+  year: 2026
+  title: Um preprint de exemplo
+  authors: com C. Colega
+  status: Submetido
+  links:
+    arXiv: https://arxiv.org/
+    Código: https://github.com/
+
+- type: thesis
+  year: 2018
+  title: Título da tese de doutorado
+  venue: Tese de doutorado (PhD thesis), Universidade Exemplo
+
+- type: progress
+  title: Um trabalho em andamento
+  authors: com D. Parceira

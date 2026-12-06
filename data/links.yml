@@ -1,0 +1,11 @@
+# Grupos de links (bloco "links"). Acrescente ou apague grupos e itens à vontade.
+
+groups:
+  - title: Ferramentas
+    items:
+      - {name: OEIS, url: "https://oeis.org/", text: "Enciclopédia de sequências de inteiros."}
+      - {name: SageMath, url: "https://doc.sagemath.org/", text: "Documentação e tutoriais do SageMath."}
+  - title: Para curiosos
+    items:
+      - {name: Numberphile, url: "https://www.youtube.com/@numberphile", text: "Vídeos sobre números."}
+      - {name: 3Blue1Brown, url: "https://www.youtube.com/@3blue1brown", text: "Explicações animadas de matemática."}

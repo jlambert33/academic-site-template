@@ -1,0 +1,206 @@
+# ------------------------------------------------------------------
+#  site.yml: configurações e páginas do site.
+#  TODO O CONTEÚDO DESTE MODELO É EXEMPLO (a pesquisadora "Ana Exemplo" não existe).
+#  Troque pelos seus dados. Veja o GUIA.md para o passo a passo.
+#
+#  Regras de escrita:
+#  - mantenha a indentação com ESPAÇOS (nunca tab);
+#  - use aspas quando o texto tiver ":" ou "#", ou começar com [ { * -
+#  - fórmulas: $...$ no texto e $$...$$ num parágrafo próprio (LaTeX);
+#  - textos aceitam **negrito**, *itálico*, [link](https://...) e listas com "- ".
+# ------------------------------------------------------------------
+
+name: Ana Exemplo
+title: Ana Exemplo                 # título da aba do navegador
+description: Ana Exemplo, Departamento de Matemática, Universidade Exemplo.
+lang: pt-BR
+email: ana.exemplo@exemplo.edu.br
+favicon: assets/favicon.svg
+
+# Três cores: principal (fundo claro), secundária (texto e rodapé escuros), destaque.
+# Para trocar de paleta, comente as três linhas ativas (# na frente) e tire o # de um dos grupos abaixo.
+# Todas as paletas foram testadas quanto ao contraste.
+colors:
+  light: "#fbfbf9"      # Grafite e laranja
+  dark: "#1e2533"
+  accent: "#e8632b"
+#  light: "#f7f9fc"     # Azul-marinho e coral
+#  dark: "#13294b"
+#  accent: "#e0552f"
+#  light: "#f8faf9"     # Petróleo e terracota
+#  dark: "#12343b"
+#  accent: "#c4513a"
+#  light: "#fbf9f7"     # Vinho e dourado
+#  dark: "#3b1f2b"
+#  accent: "#a8701a"
+#  light: "#fafafa"     # Carvão e azul
+#  dark: "#1f2328"
+#  accent: "#2463d8"
+#  light: "#f7faf7"     # Floresta e magenta
+#  dark: "#1f3a2d"
+#  accent: "#c2185b"
+#  light: "#f8fafb"     # Ardósia e turquesa
+#  dark: "#1c2733"
+#  accent: "#0f8a8a"
+#  light: "#faf9fb"     # Ameixa e mostarda
+#  dark: "#2d2340"
+#  accent: "#b5651d"
+
+# Fontes do Google Fonts (https://fonts.google.com). Comentado = Manrope + Inter.
+# Pares que funcionam bem: Manrope + Inter, "Source Serif 4" + "Source Sans 3",
+# "IBM Plex Sans" + "IBM Plex Sans", Lora + "Open Sans", "Space Grotesk" + Inter.
+# fonts:
+#   heading: Manrope
+#   body: Inter
+
+# Logo da universidade no topo, antes do nome (opcional).
+# src: versão para o tema claro (colorida); src_dark: versão branca, para o tema escuro.
+# Coloque os arquivos na pasta assets/.
+# header_logo:
+#   src: assets/logo.png
+#   src_dark: assets/logo-branco.png
+#   alt: Universidade Exemplo
+#   show_name: true          # false mostra só o logo
+
+# Arquivos de dados usados pelos blocos de publicações, palestras, ensino, orientandos e links.
+data:
+  publications: data/publications.yml
+  talks: data/talks.yml
+  teaching: data/teaching.yml
+  students: data/students.yml
+  links: data/links.yml
+
+# Palavras usadas pelo site (para um site em inglês, troque por Upcoming, Slides, Current, Former...).
+labels:
+  upcoming: Em breve
+  slides: Slides
+  video: Vídeo
+  current: Atuais
+  former: Anteriores
+  contact: Contato
+  bibtex: BibTeX
+  copied: Copiado para a área de transferência
+  copyfail: Selecione o texto para copiar
+  theme: Alternar tema claro ou escuro
+
+# ------------------------------------------------------------------
+#  Páginas: cada uma tem um id (endereço: #id), um title (menu) e uma lista de blocos.
+#  A primeira página é a inicial. "hide: true" esconde uma página ou bloco sem apagar.
+#  Um bloco cujo arquivo de dados está vazio some sozinho; uma página sem blocos sai do menu.
+#  Tipos de bloco: profile, text, cards, callout, image, publications, talks, teaching,
+#                  students, links, bruhat, lehmer, html. Veja o README.md.
+# ------------------------------------------------------------------
+pages:
+
+  - id: inicio
+    title: Início
+    blocks:
+      - type: profile
+        # photo: assets/foto.jpg        # foto redonda acima do nome (opcional)
+        subtitle: |
+          Professora adjunta · Departamento de Matemática
+          Universidade Exemplo
+        text: >
+          Trabalho com combinatória algébrica e teoria de representações. Este parágrafo é um
+          exemplo: troque pela sua apresentação, com [links](https://www.example.org) se quiser.
+        buttons:
+          - {label: ana.exemplo@exemplo.edu.br, url: "mailto:ana.exemplo@exemplo.edu.br", style: primary}
+          - {label: Publicações, url: "#publicacoes"}
+          - {label: Lattes, url: "http://lattes.cnpq.br/"}
+        aside: {type: bruhat, n: 4, start: "3412", caption: "Ordem de Bruhat em $S_4$ · toque em um elemento"}     # apague esta linha se não quiser o diagrama
+
+      - type: image                     # foto larga: coloque o arquivo em assets/ e apague "hide: true"
+        hide: true
+        src: assets/campus.jpg
+        alt: Campus da Universidade Exemplo
+        caption: Universidade Exemplo
+        credit: "Foto: Universidade Exemplo"
+        height: 300
+
+      - type: cards
+        items:
+          - title: Uma fórmula de que gosto
+            text: |
+              Exemplo de cartão com fórmula. Euler mostrou que
+
+              $$\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}.$$
+
+              Troque pelo resultado que você quiser destacar.
+            links:
+              - {label: Link de exemplo, url: "https://www.example.org"}
+          - title: Outro destaque
+            text: >
+              Um segundo cartão: um projeto atual, um software, um evento que você organiza.
+              Para ter um cartão só, apague este item inteiro.
+
+      - type: callout
+        title: Para estudantes
+        text: >
+          Oriento iniciação científica e TCC. Se você tem interesse, me escreva e conversamos
+          sobre um projeto que combine com você.
+        button: {label: Escreva para mim, url: "mailto:ana.exemplo@exemplo.edu.br"}
+
+  - id: pesquisa
+    title: Pesquisa
+    blocks:
+      - type: text
+        text: |
+          Texto de exemplo sobre a sua pesquisa. Você pode escrever vários parágrafos, separados
+          por uma linha em branco, com fórmulas como $\ell(w)=\#\{(i,j): i<j,\ w(i)>w(j)\}$.
+
+          - Listas também funcionam.
+          - Cada item começa com hífen e espaço.
+      - type: cards
+        items:
+          - {title: Tema 1, accent: false, text: "Descrição curta do primeiro tema."}
+          - {title: Tema 2, accent: false, text: "Descrição curta do segundo tema."}
+          - {title: Software, accent: false, text: "Código dos seus artigos, com [link](https://github.com)."}
+      - type: talks
+        title: Palestras
+
+  - id: publicacoes
+    title: Publicações
+    blocks:
+      - type: publications
+        groups:
+          - {type: article, title: ""}
+          - {type: preprint, title: Preprints}
+          - {type: thesis, title: Teses}
+          - {type: progress, title: Em andamento}
+
+  - id: ensino
+    title: Ensino
+    blocks:
+      - type: teaching
+
+  - id: orientandos
+    title: Orientandos
+    blocks:
+      - type: students
+
+  - id: links
+    title: Links
+    blocks:
+      - type: lehmer                   # diagrama interativo do código de Lehmer (opcional)
+        hide: true
+        title: Código de Lehmer
+        text: Digite uma permutação na notação de uma linha.
+      - type: links
+
+# ------------------------------------------------------------------
+footer:
+  lines:
+    - Sala 000
+  address: |
+    Departamento de Matemática
+    Universidade Exemplo
+    Cidade, UF, 00000-000
+  links:
+    - {label: Universidade Exemplo, url: "https://www.example.org"}
+  logo:                                  # logo no rodapé escuro: use a versão branca
+    src: ""
+    alt: Universidade Exemplo
+    url: "https://www.example.org"
+  disclaimer: >
+    Esta página não é uma publicação oficial da universidade; seu conteúdo é de inteira
+    responsabilidade da autora.
